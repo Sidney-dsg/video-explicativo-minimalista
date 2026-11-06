@@ -1,0 +1,29 @@
+{
+  "name": "video-explicativo",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "studio": "remotion studio src/index.ts",
+    "narracao": "bash scripts/preparar-narracao.sh",
+    "logo": "node scripts/importar-logo.mjs",
+    "falas": "node scripts/mapear-falas.mjs",
+    "trilha": "node scripts/gerar-audio.mjs",
+    "srt": "node scripts/gerar-srt.mjs",
+    "previa": "remotion render src/index.ts Previa5s ../Render/previa_5s.mp4 --codec=h264 --audio-codec=aac --crf=16",
+    "render": "bash scripts/render-partes.sh",
+    "tipos": "tsc -p ."
+  },
+  "dependencies": {
+    "@fontsource/ibm-plex-mono": "5.2.6",
+    "@fontsource/inter": "5.2.6",
+    "@remotion/cli": "4.0.350",
+    "@remotion/fonts": "4.0.350",
+    "react": "19.1.0",
+    "react-dom": "19.1.0",
+    "remotion": "4.0.350"
+  },
+  "devDependencies": {
+    "@types/react": "19.1.8",
+    "typescript": "5.8.3"
+  }
+}

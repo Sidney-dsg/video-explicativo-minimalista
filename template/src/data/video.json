@@ -1,0 +1,14 @@
+{
+  "_comment": "Configuração do projeto. 'velocidade': aceleração da narração (1.15 = 115%). 'duracao' é preenchida por 'npm run narracao' (narração acelerada + 'respiroFinal' para o fechamento com o logo). 'faixaDuracao': duração final esperada em segundos (1:00 a 1:40). Deixe 'narracao'/'trilha' como null enquanto o áudio não existir.",
+  "nome": "video_explicativo",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "duracao": 10,
+  "velocidade": 1.15,
+  "respiroFinal": 5,
+  "faixaDuracao": [60, 100],
+  "narracao": null,
+  "trilha": null,
+  "volumeTrilha": 0.5
+}

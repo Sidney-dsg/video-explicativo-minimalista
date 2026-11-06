@@ -1,0 +1,7 @@
+{
+  "_comment": "Trilha instrumental discreta (sem efeitos sonoros). 'acordes': [início em s, notas MIDI]. Se vazio, usa uma progressão padrão em Ré menor que muda a cada 'trocaPadrao' segundos. 'arpejos' e 'pulso': trechos [início, fim(, intensidade)] para dar movimento a viradas da história.",
+  "acordes": [],
+  "trocaPadrao": 8,
+  "arpejos": [],
+  "pulso": null
+}
