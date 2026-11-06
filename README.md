@@ -14,7 +14,7 @@ Skill para Claude Code que produz vídeos explicativos verticais (Reels, TikTok,
 Clone dentro da pasta de skills do Claude Code:
 
 ```bash
-git clone https://github.com/<seu-usuario>/video-explicativo-minimalista ~/.claude/skills/video-explicativo-minimalista
+git clone https://github.com/Sidney-dsg/video-explicativo-minimalista ~/.claude/skills/video-explicativo-minimalista
 ```
 
 Depois peça ao Claude algo como: "faça um vídeo explicativo minimalista com este roteiro".
