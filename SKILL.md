@@ -26,6 +26,7 @@ Padrões que **não** precisam ser perguntados (só mude se o usuário pedir):
 - **Aceleração**: a narração é acelerada para **115%** (1,15×, sem mudar o tom) — `velocidade` em `video.json`. Todos os tempos do projeto são em segundos da narração já acelerada.
 - **Duração**: o vídeo final fica entre **1:00 e 1:40** (narração acelerada + ~5 s de fechamento com o logo). Na velocidade de 115%, isso equivale a um roteiro de cerca de **160 a 270 palavras**. Se o roteiro estiver fora dessa faixa, avise o usuário antes de gerar a narração; não corte nem estique o roteiro por conta própria.
 - **Pesquisa de logo e imagens**: sempre feita, sem o usuário pedir — logo das marcas, retrato das pessoas citadas e provas da época (passo 3). Só não faça se ele disser que não quer imagens reais.
+- **Legenda do post**: sempre escrita no fim, sem o usuário pedir (passo 12).
 - **Formato**: 1080 × 1920, 30 fps.
 - **Som**: só a narração, **sem fundo musical** e sem efeitos sonoros.
 - **Aviso de IA**: todo vídeo leva no rodapé, do primeiro ao último frame, "Este vídeo foi produzido com auxílio de sistemas de inteligência artificial." (`avisoIA` em `video.json`, componente `AvisoIA`). Não é opcional; só o próprio usuário pode pedir para tirar.
@@ -46,6 +47,7 @@ Padrões que **não** precisam ser perguntados (só mude se o usuário pedir):
 9. **Sem fundo musical (padrão).** O vídeo sai só com a narração: sem trilha e sem efeitos sonoros. Não rode `npm run trilha` e deixe `trilha: null` em `video.json`. Só se o usuário pedir música: `npm run trilha` gera um pad instrumental discreto (arpejo/pulsação opcionais em `src/data/trilha.json`).
 10. **Render.** `npm run render` → `../Render/<nome>.mp4` (H.264 + AAC, faststart) e `../Render/<nome>.srt`. Sempre em partes (ver seção 7).
 11. **Conferência e entrega.** Ver checklist (seção 8). Entregue MP4, SRT, o projeto editável e a lista de imagens com fonte e licença, com o crédito pronto para a legenda do post; ajustes posteriores → re-renderize só as partes afetadas.
+12. **Legenda do post — padrão em todo vídeo.** Com o vídeo final conferido, leia [referencias/legenda-do-post.md](referencias/legenda-do-post.md), escreva a legenda da publicação, grave em `../Render/<nome>_legenda.txt` e mostre na mesma resposta da entrega, pronta para copiar.
 
 ## 3. Direção de arte
 
@@ -131,6 +133,7 @@ Motor em `src/camera.ts` e `src/components/Espaco3D.tsx`.
 - [ ] Legendas com no máximo 2 linhas, sincronizadas com a fala; SRT gerado do mesmo `legendas.json`.
 - [ ] Logo e imagens pesquisados, cada pessoa confirmada pela legenda da fonte, e `imagens/creditos.txt` completo.
 - [ ] Na entrega: imagens sem licença livre e marcas registradas avisadas, e crédito para a legenda do post.
+- [ ] Legenda do post gravada e mostrada na entrega, só com fatos do roteiro, com a chamada final e os créditos das imagens.
 - [ ] Números conferidos com o roteiro; arredondamentos explicados.
 - [ ] Áudio: só a narração, sem fundo musical e sem SFX (salvo pedido do usuário).
 - [ ] Aviso de IA legível no rodapé, do primeiro ao último frame.

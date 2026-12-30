@@ -10,6 +10,7 @@ Skill para Claude Code que produz vídeos explicativos verticais (Reels, TikTok,
 - `exemplos/predios/` — vídeo curto de referência do motor 3D/parallax (prédios na cidade, 10 s, sem locução).
 - `referencias/padroes-de-cena.md` — componentes e padrões de cena.
 - `referencias/pesquisa-de-imagens.md` — pesquisa padrão de logo e imagens reais, com fontes, licenças e créditos.
+- `referencias/legenda-do-post.md` — legenda da publicação, escrita ao fim de todo vídeo.
 
 ## Instalação
 
