@@ -7,7 +7,9 @@ Skill para Claude Code que produz vídeos explicativos verticais (Reels, TikTok,
 - `SKILL.md` — instruções da skill (fluxo de produção, direção de arte, linguagem de animação, checklist).
 - `template/` — projeto Remotion pronto para copiar (Remotion 4, React 19, TypeScript).
 - `exemplos/airbnb/` — vídeo completo de referência, cena por cena.
+- `exemplos/predios/` — vídeo curto de referência do motor 3D/parallax (prédios na cidade, 10 s, sem locução).
 - `referencias/padroes-de-cena.md` — componentes e padrões de cena.
+- `referencias/pesquisa-de-imagens.md` — pesquisa padrão de logo e imagens reais, com fontes, licenças e créditos.
 
 ## Instalação
 

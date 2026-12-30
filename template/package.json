@@ -5,6 +5,7 @@
   "scripts": {
     "studio": "remotion studio src/index.ts",
     "narracao": "bash scripts/preparar-narracao.sh",
+    "retrato": "bash scripts/retrato.sh",
     "logo": "node scripts/importar-logo.mjs",
     "falas": "node scripts/mapear-falas.mjs",
     "trilha": "node scripts/gerar-audio.mjs",

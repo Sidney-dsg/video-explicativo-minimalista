@@ -1,12 +1,15 @@
 import React from 'react';
 import {AbsoluteFill, Audio, Composition, staticFile} from 'remotion';
+import {AvisoIA, Capitulos} from './components/Hud';
 import {Legendas} from './components/Textos';
+import {CAPITULOS} from './data/capitulos';
 import legendas from './data/legendas.json';
 import {DURACAO_TOTAL} from './data/tempos';
 import video from './data/video.json';
 import {carregarFontes} from './fontes';
 import {Abertura} from './scenes/Abertura';
 import {Encerramento} from './scenes/Encerramento';
+import {Objeto} from './scenes/Objeto';
 import {CORES, VIDEO} from './theme';
 
 carregarFontes();
@@ -23,6 +26,7 @@ const Audios: React.FC = () => (
 const Cenas: React.FC = () => (
   <>
     <Abertura />
+    <Objeto />
     <Encerramento />
   </>
 );
@@ -30,7 +34,10 @@ const Cenas: React.FC = () => (
 const Video: React.FC = () => (
   <AbsoluteFill style={{backgroundColor: CORES.fundo}}>
     <Cenas />
+    <Capitulos itens={CAPITULOS} duracao={DURACAO_TOTAL} />
     <Legendas itens={legendas.legendas} fps={VIDEO.fps} />
+    {/* Obrigatório em todo vídeo desta skill. */}
+    <AvisoIA texto={video.avisoIA} responsavel={video.responsavelIA ?? undefined} />
     <Audios />
   </AbsoluteFill>
 );

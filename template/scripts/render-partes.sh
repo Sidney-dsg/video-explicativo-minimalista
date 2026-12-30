@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # Renderiza o vídeo em partes de 600 frames (cada uma numa sessão nova do navegador),
-# junta sem recompressão e mixa narração (frente) + trilha (fundo) com o ffmpeg.
+# junta sem recompressão e põe a narração com o ffmpeg (trilha só se video.json tiver "trilha").
 # Renderizar tudo de uma vez trava o carregamento de fontes depois de ~2500 frames.
 # Partes já existentes em ../Render/partes são reaproveitadas: apague só as afetadas.
 set -u
@@ -40,9 +40,11 @@ if [ "$NARR" != "-" ] && [ "$TRILHA" != "-" ]; then
   ffmpeg -v error -y -i "$PARTES/video_mudo.mp4" -i "public/$NARR" -i "public/$TRILHA" \
     -filter_complex "[2:a]volume=$VOL[m];[1:a]aresample=48000,pan=stereo|c0=c0|c1=c0[v];[v][m]amix=inputs=2:duration=longest:normalize=0[a]" \
     -map 0:v -map "[a]" -c:v copy -c:a aac -b:a 192k -ar 48000 -movflags +faststart "$FINAL"
-elif [ "$NARR" != "-" ] || [ "$TRILHA" != "-" ]; then
-  A=$([ "$NARR" != "-" ] && echo "public/$NARR" || echo "public/$TRILHA")
-  ffmpeg -v error -y -i "$PARTES/video_mudo.mp4" -i "$A" -map 0:v -map 1:a -c:v copy -c:a aac -b:a 192k -ar 48000 -ac 2 -movflags +faststart "$FINAL"
+elif [ "$NARR" != "-" ]; then
+  # Padrão: só a narração, sem fundo musical. O silêncio final acompanha o fechamento com o logo.
+  ffmpeg -v error -y -i "$PARTES/video_mudo.mp4" -i "public/$NARR" \
+    -filter_complex "[1:a]aresample=48000,pan=stereo|c0=c0|c1=c0,volume=-0.5dB,alimiter=limit=0.8:level=false,apad=whole_dur=$DUR[a]" \
+    -map 0:v -map "[a]" -c:v copy -c:a aac -b:a 192k -ar 48000 -movflags +faststart "$FINAL"
 else
   cp "$PARTES/video_mudo.mp4" "$FINAL"
 fi

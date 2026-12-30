@@ -29,6 +29,8 @@ export const LAYOUT = {
   topoConteudo: 300, // primeiro bloco de conteúdo
   limiteConteudo: 1300, // nada de diagrama abaixo disso
   centroLegenda: 1462, // ~76% da altura, acima da interface do Reels
+  topoCapitulos: 112, // barra de capítulos + tempo restante
+  rodapeAviso: 1792, // aviso obrigatório de uso de IA
   traco: 2.5,
 };
 

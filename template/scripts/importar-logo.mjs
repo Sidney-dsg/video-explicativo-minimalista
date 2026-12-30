@@ -5,6 +5,7 @@
 // entra como texto, letra a letra, da esquerda para a direita.
 import fs from 'node:fs';
 import path from 'node:path';
+import {fileURLToPath} from 'node:url';
 
 const arq = process.argv[2];
 if (!arq) {
@@ -12,7 +13,7 @@ if (!arq) {
   process.exit(1);
 }
 const svg = fs.readFileSync(arq, 'utf8');
-const raiz = path.resolve(path.dirname(new URL(import.meta.url).pathname.replace(/^\/([A-Za-z]:)/, '$1')), '..');
+const raiz = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 
 const attr = (tag, nome) => {
   const m = tag.match(new RegExp(`\\s${nome}="([^"]*)"`));

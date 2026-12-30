@@ -1,0 +1,29 @@
+{
+  "_comment": "Sem locução: a legenda carrega o texto sozinha.",
+  "legendas": [
+    {
+      "inicio": 0.35,
+      "fim": 3.45,
+      "linhas": [
+        "Um prédio é só uma caixa",
+        "empilhada muitas vezes."
+      ]
+    },
+    {
+      "inicio": 3.75,
+      "fim": 6.65,
+      "linhas": [
+        "20 andares de 3 metros:",
+        "60 metros de altura."
+      ]
+    },
+    {
+      "inicio": 6.95,
+      "fim": 9.85,
+      "linhas": [
+        "Repita num quarteirão",
+        "e você tem uma cidade."
+      ]
+    }
+  ]
+}

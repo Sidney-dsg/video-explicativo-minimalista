@@ -1,7 +1,20 @@
 {
   "_comment": "Legendas sincronizadas com a narração (segundos). Fonte única para a tela e para o SRT. No máximo 2 linhas por item, ~34 caracteres por linha.",
   "legendas": [
-    {"inicio": 0.2, "fim": 4.8, "linhas": ["Primeira frase do roteiro", "em até duas linhas."]},
-    {"inicio": 4.9, "fim": 10.0, "linhas": ["Segunda frase."]}
+    {
+      "inicio": 0.2,
+      "fim": 3.8,
+      "linhas": [
+        "Primeira frase do roteiro",
+        "em até duas linhas."
+      ]
+    },
+    {
+      "inicio": 4.1,
+      "fim": 8.8,
+      "linhas": [
+        "Segunda frase, sobre o objeto."
+      ]
+    }
   ]
 }

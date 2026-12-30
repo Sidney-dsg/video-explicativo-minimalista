@@ -41,13 +41,14 @@ export const Imagem: React.FC<{
 };
 
 // Retrato circular com anel desenhado em volta.
-export const Retrato: React.FC<{src: string; x: number; y: number; tam: number; inicio: number; opacidade?: number}> = ({
+export const Retrato: React.FC<{src: string; x: number; y: number; tam: number; inicio: number; opacidade?: number; cor?: string}> = ({
   src,
   x,
   y,
   tam,
   inicio,
   opacidade = 1,
+  cor = CORES.cinza1,
 }) => {
   const frame = useCurrentFrame();
   const pAnel = progresso(frame, f(inicio), f(inicio) + 16);
@@ -75,8 +76,8 @@ export const Retrato: React.FC<{src: string; x: number; y: number; tam: number; 
         <Traco
           d={`M${folga + r} ${folga} A${r} ${r} 0 1 1 ${folga + r - 0.01} ${folga}`}
           p={pAnel}
-          cor={CORES.cinza1}
-          largura={2}
+          cor={cor}
+          largura={2.5}
         />
       </svg>
     </div>

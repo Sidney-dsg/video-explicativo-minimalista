@@ -1,0 +1,19 @@
+{
+  "_comment": "Vídeo de teste do motor 3D/parallax: prédios na cidade, 10 s, sem locução, só legenda.",
+  "nome": "predios_cidade",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "duracao": 10,
+  "velocidade": 1.15,
+  "respiroFinal": 5,
+  "faixaDuracao": [
+    8,
+    12
+  ],
+  "narracao": null,
+  "trilha": null,
+  "volumeTrilha": 0.5,
+  "avisoIA": "Este vídeo foi produzido com auxílio de sistemas de inteligência artificial.",
+  "responsavelIA": null
+}

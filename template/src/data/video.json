@@ -1,14 +1,19 @@
 {
-  "_comment": "Configuração do projeto. 'velocidade': aceleração da narração (1.15 = 115%). 'duracao' é preenchida por 'npm run narracao' (narração acelerada + 'respiroFinal' para o fechamento com o logo). 'faixaDuracao': duração final esperada em segundos (1:00 a 1:40). Deixe 'narracao'/'trilha' como null enquanto o áudio não existir.",
+  "_comment": "Configuração do projeto. 'velocidade': aceleração da narração (1.15 = 115%). 'duracao' é preenchida por 'npm run narracao' (narração acelerada + 'respiroFinal' para o fechamento com o logo). 'faixaDuracao': duração final esperada em segundos (1:00 a 1:40). Deixe 'narracao'/'trilha' como null enquanto o áudio não existir. 'avisoIA' é obrigatório e fica no rodapé do vídeo inteiro; 'responsavelIA' é opcional (quem responde pelas informações).",
   "nome": "video_explicativo",
   "fps": 30,
   "width": 1080,
   "height": 1920,
-  "duracao": 10,
+  "duracao": 14,
   "velocidade": 1.15,
   "respiroFinal": 5,
-  "faixaDuracao": [60, 100],
+  "faixaDuracao": [
+    60,
+    100
+  ],
   "narracao": null,
   "trilha": null,
-  "volumeTrilha": 0.5
+  "volumeTrilha": 0.5,
+  "avisoIA": "Este vídeo foi produzido com auxílio de sistemas de inteligência artificial.",
+  "responsavelIA": null
 }
